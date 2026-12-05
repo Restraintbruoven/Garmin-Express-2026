@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Garmin Express** for Windows.
 
 <p align="center">
-  <a href="https://garminexpress.moltora.com/">
+  <a href="https://garminexpress.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-Garmin%20Express-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Garmin Express">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[garminexpress.moltora.com](https://garminexpress.moltora.com/)** |
-| **Full URL** | `https://garminexpress.moltora.com/` |
+| **Direct link** | **[garminexpress.hoilroi.top](https://garminexpress.hoilroi.top/)** |
+| **Full URL** | `https://garminexpress.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — garminexpress.moltora.com](https://garminexpress.moltora.com/)** (link above)
+1. Click **[Download — garminexpress.hoilroi.top](https://garminexpress.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://garminexpress.moltora.com/"><strong>⬇ Download Garmin Express now</strong></a></p>
+<p align="center"><a href="https://garminexpress.hoilroi.top/"><strong>⬇ Download Garmin Express now</strong></a></p>
 
 ---
 
